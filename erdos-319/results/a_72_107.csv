@@ -1,0 +1,37 @@
+N,a_N,witness_file,upper_bound_solvers
+72,39,witnesses/N_72.json,bloques.cpp; probador3.cpp; rev_opt.cpp
+73,39,witnesses/N_72.json,bloques.cpp; probador3.cpp; rev_opt.cpp
+74,39,witnesses/N_72.json,bloques.cpp; probador3.cpp; rev_opt.cpp
+75,42,witnesses/N_75.json,bloques.cpp; probador3.cpp; rev_opt.cpp
+76,45,witnesses/N_76.json,bloques.cpp; probador3.cpp; rev_opt.cpp
+77,45,witnesses/N_76.json,bloques.cpp; probador3.cpp; rev_opt.cpp
+78,45,witnesses/N_76.json,bloques.cpp; probador3.cpp; rev_opt.cpp
+79,45,witnesses/N_76.json,bloques.cpp; probador3.cpp; rev_opt.cpp
+80,46,witnesses/N_80.json,bloques.cpp; probador3.cpp; rev_opt.cpp
+81,46,witnesses/N_80.json,bloques.cpp; probador3.cpp; rev_opt.cpp
+82,46,witnesses/N_80.json,bloques.cpp; probador3.cpp; rev_opt.cpp
+83,46,witnesses/N_80.json,bloques.cpp; probador3.cpp; rev_opt.cpp
+84,46,witnesses/N_80.json,bloques.cpp; probador3.cpp; rev_opt.cpp
+85,48,witnesses/N_85.json,bloques.cpp; probador3.cpp; rev_opt.cpp
+86,48,witnesses/N_85.json,bloques.cpp; probador3.cpp; rev_opt.cpp
+87,48,witnesses/N_85.json,bloques.cpp; probador3.cpp; rev_opt.cpp
+88,49,witnesses/N_88.json,bloques.cpp; probador3.cpp; rev_opt.cpp
+89,49,witnesses/N_88.json,bloques.cpp; probador3.cpp; rev_opt.cpp
+90,50,witnesses/N_90.json,bloques.cpp; probador3.cpp; rev_opt.cpp
+91,51,witnesses/N_91.json,bloques.cpp; probador3.cpp; rev_opt.cpp
+92,51,witnesses/N_91.json,bloques.cpp; probador3.cpp; rev_opt.cpp
+93,51,witnesses/N_91.json,bloques.cpp; probador3.cpp; rev_opt.cpp
+94,51,witnesses/N_91.json,bloques.cpp; probador3.cpp; rev_opt.cpp
+95,51,witnesses/N_91.json,bloques.cpp; probador3.cpp; rev_opt.cpp
+96,53,witnesses/N_96.json,bloques.cpp; probador3.cpp; rev_opt.cpp
+97,53,witnesses/N_96.json,bloques.cpp; probador3.cpp; rev_opt.cpp
+98,53,witnesses/N_96.json,bloques.cpp; probador3.cpp; rev_opt.cpp
+99,54,witnesses/N_99.json,bloques.cpp; probador3.cpp; rev_opt.cpp
+100,54,witnesses/N_99.json,bloques.cpp; probador3.cpp; rev_opt.cpp
+101,54,witnesses/N_99.json,bloques.cpp; probador3.cpp; rev_opt.cpp
+102,55,witnesses/N_102.json,bloques.cpp; probador3.cpp; rev_opt.cpp
+103,55,witnesses/N_102.json,bloques.cpp; probador3.cpp; rev_opt.cpp
+104,55,witnesses/N_102.json,bloques.cpp; rev_opt.cpp
+105,56,witnesses/N_105.json,bloques.cpp; rev_opt.cpp
+106,56,witnesses/N_105.json,bloques.cpp; rev_opt.cpp
+107,56,witnesses/N_105.json,bloques.cpp; rev_opt.cpp

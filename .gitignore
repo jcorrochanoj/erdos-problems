@@ -1,0 +1,21 @@
+# compiled binaries and build output
+build/
+*.o
+*.so
+src/bloques
+src/probador3
+verification/rev_opt
+verification/rev_mitm
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Lean
+.lake/
+*.olean
+*.log
+
+# OS
+.DS_Store
