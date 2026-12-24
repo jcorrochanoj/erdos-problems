@@ -1,0 +1,191 @@
+{
+ "checks": [
+  {
+   "check": "a_1e10.csv: Problem-a-Day table (11 rows)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "a_1e10.csv: A061070 b-file V'(n), n=1..10000",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "a_1e10.csv: A264810 b-file V(n), 10000 values",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "a_1e10.csv: A221283 V(10^k), k=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "a_1e10.csv: V'<=V, E=V-V', V' monotone",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "a_vprime_1e11.csv: Problem-a-Day table (11 rows)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "a_vprime_1e11.csv: A061070 b-file V'(n), n=1..10000",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "a_vprime_1e11.csv: A264810 b-file V(n), 10000 values",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "a_vprime_1e11.csv: A221283 V(10^k), k=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "a_vprime_1e11.csv: V'<=V, E=V-V', V' monotone",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "b_1e8.csv: Problem-a-Day table (11 rows)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "b_1e8.csv: A061070 b-file V'(n), n=1..10000",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "b_1e8.csv: A264810 b-file V(n), 10000 values",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "b_1e8.csv: A221283 V(10^k), k=[0, 1, 2, 3, 4, 5, 6, 7, 8]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "b_1e8.csv: V'<=V, E=V-V', V' monotone",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "b_1e9.csv: Problem-a-Day table (11 rows)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "b_1e9.csv: A061070 b-file V'(n), n=1..10000",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "b_1e9.csv: A264810 b-file V(n), 10000 values",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "b_1e9.csv: A221283 V(10^k), k=[0, 1, 2, 3, 4, 5, 6, 7, 8]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "b_1e9.csv: V'<=V, E=V-V', V' monotone",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "A=a_1e10.csv vs B=b_1e8.csv: V' on 10012 common x (max 100000000)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "A vs B: V on 10012 common x (max 100000000)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "A=a_1e10.csv vs B=b_1e9.csv: V' on 10015 common x (max 1000000000)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "A vs B: V on 10012 common x (max 100000000)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "A=a_vprime_1e11.csv vs B=b_1e8.csv: V' on 10012 common x (max 100000000)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "A vs B: V on 10012 common x (max 100000000)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "A=a_vprime_1e11.csv vs B=b_1e9.csv: V' on 10015 common x (max 1000000000)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "A vs B: V on 10012 common x (max 100000000)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "B dense table n=1..10000 vs A061070 and A264810 b-files",
+   "ok": true,
+   "detail": "[] []"
+  },
+  {
+   "check": "a_1e10.csv: sum phi(n), n<=X=10000000000 (mod 2^64) = Phi(X)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "a_1e10.csv: sum phi(n), n<=NMAX=63312287507 (mod 2^64) = Phi(NMAX)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "a_1e10.csv: 1100 trial-division spot checks, no odd values",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "a_vprime_1e11.csv: sum phi(n), n<=X=100000000000 (mod 2^64) = Phi(X)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "a_vprime_1e11.csv: sum phi(n), n<=NMAX=100000000000 (mod 2^64) = Phi(NMAX)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "a_vprime_1e11.csv: 1647 trial-division spot checks, no odd values",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "b_1e8.csv: sum phi(n), n<=L=611291051 (mod 2^64) = Phi(L)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "b_1e9.csv: sum phi(n), n<=L=1000000000 (mod 2^64) = Phi(L)",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "passed": 37,
+ "failed": 0
+}
