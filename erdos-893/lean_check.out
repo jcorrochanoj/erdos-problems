@@ -1,0 +1,8 @@
+'Erdos893.coprime_two_pow_sub_one_add_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos893.sigma_zero_two_pow_two_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos893.f_two_mul_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos893.two_mul_f_add_le_f_two_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos893.two_mul_f_lt_f_two_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos893.two_lt_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos893.f_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos893.le_f' depends on axioms: [propext, Classical.choice, Quot.sound]

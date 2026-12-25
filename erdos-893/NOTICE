@@ -1,0 +1,15 @@
+Erdős problem 893 — uniform doubling bound
+
+The definition
+
+    def f (n : ℕ) : ℕ :=  ∑ k ∈ Finset.Icc 1 n, σ 0 (2^k - 1)
+
+in lean/Erdos893Uniform.lean is copied verbatim from
+google-deepmind/formal-conjectures, file FormalConjectures/ErdosProblems/893.lean,
+last changed in commit ba51a28fcd9fb8c75cc13a87075eddf9f4651bd9 (2026-12-09).
+Copyright 2025 The Formal Conjectures Authors. Licensed under the Apache License,
+Version 2.0 (see LICENSE).
+
+The numerical check compares against the OEIS b-files of A046801 and A401468
+(https://oeis.org/A046801, https://oeis.org/A401468), included under verify/oeis
+for reproducibility. OEIS content is licensed CC BY-SA 4.0.
