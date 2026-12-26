@@ -1,0 +1,10 @@
+name = "erdos313structure"
+defaultTargets = ["Erdos313Structure"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "5159a472ee098f02aac7e2a09a2849a51a57ecff"
+
+[[lean_lib]]
+name = "Erdos313Structure"

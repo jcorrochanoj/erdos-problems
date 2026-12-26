@@ -1,0 +1,13 @@
+Erdős Problem 313 — structural theory, odd-solution obstruction, small-cardinality classification, and kernel-certified A054377 witnesses
+
+The definitions `Erdos313.erdos313Solutions` and `Erdos313.IsPrimaryPseudoperfect`
+in `lean/Erdos313Structure.lean` are copied verbatim from `google-deepmind/formal-conjectures`:
+- `FormalConjectures/ErdosProblems/313.lean` (commit 7db2ea3b91bfbd0ab620215163e6c488bbb916d5, 2026-10-14).
+
+In addition, `Erdos313.exists_at_least_eight_primary_pseudoperfect` retains the statement and
+outer Finset-cardinality proof scaffold from `erdos_313.variants.exists_at_least_eight_primary_pseudoperfect`
+in the same upstream file, replacing its `native_decide` proof of the 8th term with kernel-verified
+Lucas–Pratt primality certificates (`lucas_primality` + `powModFuel`) and `native_decide`-free arithmetic.
+
+Copyright 2025 The Formal Conjectures Authors. Licensed under the Apache License, Version 2.0
+(see LICENSE).

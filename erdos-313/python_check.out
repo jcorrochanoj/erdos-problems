@@ -1,0 +1,22 @@
+== 1. Verifying all 8 known terms of OEIS A054377 ==
+  a(1) = 2  (|P|=1, primes=[2]) -> OK
+  a(2) = 6  (|P|=2, primes=[2, 3]) -> OK
+  a(3) = 42  (|P|=3, primes=[2, 3, 7]) -> OK
+  a(4) = 1806  (|P|=4, primes=[2, 3, 7, 43]) -> OK
+  a(5) = 47058  (|P|=5, primes=[2, 3, 11, 23, 31]) -> OK
+  a(6) = 2214502422  (|P|=6, primes=[2, 3, 11, 23, 31, 47059]) -> OK
+  a(7) = 52495396602  (|P|=7, primes=[2, 3, 11, 17, 101, 149, 3109]) -> OK
+  a(8) = 8490421583559688410706771261086  (|P|=8, primes=[2, 3, 11, 23, 31, 47059, 2217342227, 1729101023519]) -> OK
+== 2. Exhaustive exact search for |P| = 1, 2, 3, 4, 5 ==
+  |P| = 1: unique solution (2, [2]) -> OK
+  |P| = 2: unique solution (6, [2, 3]) -> OK
+  |P| = 3: unique solution (42, [2, 3, 7]) -> OK
+  |P| = 4: unique solution (1806, [2, 3, 7, 43]) -> OK
+  |P| = 5: unique solution (47058, [2, 3, 11, 23, 31]) -> OK
+== 3. Odd-prime harmonic threshold ==
+  k= 2: sum=8/15 (0.533333333), prod=15, sum+1/prod < 1: True
+  k= 4: sum=886/1155 (0.767099567), prod=1155, sum+1/prod < 1: True
+  k= 6: sum=230456/255255 (0.902846173), prod=255255, sum+1/prod < 1: True
+  k= 8: sum=111429982/111546435 (0.998956013), prod=111546435, sum+1/prod < 1: True
+  k=10: sum=106868339918/100280245065 (1.065696836), prod=100280245065, sum+1/prod < 1: False
+ALL INDEPENDENT PYTHON CHECKS PASSED.
