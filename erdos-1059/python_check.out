@@ -1,0 +1,14 @@
+Range checked: p <= 1,000,000
+Minimum strict prime: 101
+First 12 strict terms: [101, 211, 367, 409, 419, 461, 557, 673, 709, 769, 937, 967]
+OEIS-only primes (A064152 \ strict) <= 1,000,000: [2]
+Checkpoint counts (strict vs. OEIS A064152):
+  10^2: strict=0  oeis=1  diff=1
+  10^3: strict=12  oeis=13  diff=1
+  10^4: strict=94  oeis=95  diff=1
+  10^5: strict=900  oeis=901  diff=1
+  10^6: strict=7,874  oeis=7,875  diff=1
+Equality hits p - k! == nextprime(k)^2 for p <= 1,000,000: [(769, 6, 7)]
+Second sharpness witness verified: p = 6,227,021,089 = 13! + 17^2 (prime, all 13 subtractions composite)
+Equality witnesses k! + nextprime(k)^2 for 1 <= k <= 20: [(6, 7, 769), (13, 17, 6227021089)]
+ALL PYTHON CHECKS PASSED
